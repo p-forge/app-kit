@@ -138,7 +138,7 @@ app-kit/
 ├── types/                   # TypeScript types
 ├── supabase/
 │   └── migrations/          # Database migrations
-└── middleware.ts            # Auth middleware
+└── proxy.ts                 # Auth proxy (Next.js 16+)
 ```
 
 ## Key Features Explained

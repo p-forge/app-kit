@@ -20,7 +20,7 @@ App Kit = Next.js 16 + Supabase Auth + Stripe Payments + OpenAI + shadcn/ui
 
 | File | Purpose | When to Edit |
 |------|---------|--------------|
-| `middleware.ts` | Auth protection, redirects | Add new protected routes |
+| `proxy.ts` | Auth protection, redirects | Add new protected routes |
 | `app/globals.css` | Design system, CSS vars | Customize colors/theme |
 | `lib/supabase/*` | Database clients | Never (unless debugging) |
 | `lib/stripe/*` | Payment logic | Add new payment features |
@@ -398,8 +398,7 @@ If you're stuck, try these prompts:
 
 ## Project-Specific Gotchas
 
-1. **Middleware deprecation warning** - This is expected, Next.js is transitioning naming
-2. **AI chat component** - Stubbed out, needs AI SDK v5 update
+1. **AI chat component** - Stubbed out, needs AI SDK v5 update
 3. **Stripe types** - Use `any` for subscription periods (type issue with SDK)
 4. **Supabase cookies** - Must use `@supabase/ssr`, not `auth-helpers`
 5. **Build placeholders** - Env vars need fallbacks for successful builds
