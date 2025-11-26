@@ -1,5 +1,6 @@
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { redirect } from "next/navigation";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -34,17 +35,22 @@ export default async function DashboardPage() {
       </div>
 
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        <Card>
-          <CardHeader>
-            <CardTitle>Getting Started</CardTitle>
-            <CardDescription>Your SaaS boilerplate is ready</CardDescription>
-          </CardHeader>
-          <CardContent>
-            <p className="text-sm text-muted-foreground">
-              This is your dashboard. Start building your app from here.
-            </p>
-          </CardContent>
-        </Card>
+        <Link href="/sleep" className="block">
+          <Card className="h-full cursor-pointer transition-colors hover:bg-accent">
+            <CardHeader>
+              <CardTitle>Sleep Tracker</CardTitle>
+              <CardDescription>Nurse Sleep Management MVP</CardDescription>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sm text-muted-foreground">
+                Track your sleep patterns, log entries, and access educational resources for night shift nurses.
+              </p>
+              <Button variant="ghost" size="sm" className="mt-4">
+                Open Sleep Tracker →
+              </Button>
+            </CardContent>
+          </Card>
+        </Link>
 
         <Card>
           <CardHeader>
