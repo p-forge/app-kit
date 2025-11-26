@@ -126,6 +126,21 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Demo Section */}
+      <section className="border-t py-24">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="mb-8 text-3xl font-bold">Try Our Demo Apps</h2>
+          <div className="flex justify-center gap-4">
+            <Button asChild variant="outline" size="lg">
+              <Link href="/soccer">⚽ Live Soccer Scores</Link>
+            </Button>
+          </div>
+          <p className="mt-4 text-sm text-muted-foreground">
+            Check out our live soccer scores demo - no login required!
+          </p>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="container mx-auto px-4 py-24 text-center">
         <div className="mx-auto max-w-2xl space-y-8">
