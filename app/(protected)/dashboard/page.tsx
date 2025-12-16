@@ -1,5 +1,6 @@
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { redirect } from "next/navigation";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -36,13 +37,16 @@ export default async function DashboardPage() {
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         <Card>
           <CardHeader>
-            <CardTitle>Getting Started</CardTitle>
-            <CardDescription>Your SaaS boilerplate is ready</CardDescription>
+            <CardTitle>Time Tracker MVP</CardTitle>
+            <CardDescription>Track your time and projects</CardDescription>
           </CardHeader>
           <CardContent>
-            <p className="text-sm text-muted-foreground">
-              This is your dashboard. Start building your app from here.
+            <p className="text-sm text-muted-foreground mb-4">
+              Simple time tracking with timer, manual entries, and daily summaries.
             </p>
+            <Link href="/time-tracker">
+              <Button className="w-full">Open Time Tracker</Button>
+            </Link>
           </CardContent>
         </Card>
 
